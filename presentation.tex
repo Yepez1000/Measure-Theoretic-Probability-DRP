@@ -185,12 +185,56 @@ $f^- = \max\{-f,0\}$ and $f^+ = \max\{f,0\}$
 % ==========================
 \begin{frame}{Probability Theory}
   Probability Measure,
+  1. Measure of the empty set is 0, and of the space is 1:
+  \[
+    P(\varempty) = 0 , P(\omega) = 1
+  \]
+  2. Subadditivity 
+  \[
+    P(\bigcup_{i=0}^{\infty}P(A_i)\leq \sum_{i=0}^{\infty}P(A_i))
+  \]
+  3. If All $A_i$ are disjoint 
+  \[
+    P(\bigcup_{i=0}^{\infty}P(A_i) = \sum_{i=0}^{\infty}P(A_i))
+  \]
+  From 2 it follows that if $A\subset B$ Then 
+
+
 
   Sigma algebra
 
   Probability Space 
 
   
+
+
+\end{frame}
+
+
+\begin{frame}{Probabilty Space}
+  $(\Omega, \mathbb{F}, P)$ is a probability space where $\Omega$ is a set, and $\mathbb{F}$ is a sigma algebra, P is a probability measure. 
+  $\omgea \in \Omega$ is a sample point
+  $
+\begin{center}
+\begin{tikzpicture}
+    % Sample space
+    \draw (0,0) rectangle (8,5);
+    \node at (7.5,4.5) {$\Omega$};
+
+    % Events
+    \draw[fill=blue!20] (3,2.5) circle (1.7);
+    \draw[fill=red!20, fill opacity=0.5] 
+        (5,2.5) circle (1.7);
+
+    % Labels
+    \node at (2,2.5) {$A$};
+    \node at (6,2.5) {$B$};
+
+    % Individual outcome
+    \fill (4,2) circle (2pt);
+    \node[right] at (4,2) {$\omega$};
+\end{tikzpicture}
+\end{center}
 
 
 \end{frame}
