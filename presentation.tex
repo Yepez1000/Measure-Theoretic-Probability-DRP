@@ -2,6 +2,7 @@
 
 \usetheme{Madrid}
 \usepackage{tikz}
+\usepackage{graphicx}
 
 
 \title{Measure Theoretic Probability}
@@ -151,7 +152,7 @@ Lebesgue  Integral
 
   1. Measure of the empty set is 0, and of the space is 1:
   \[
-    P(\varempty) = 0 , P(\omega) = 1
+    P(\varnothing) = 0 , P(\omega) = 1
   \]
   2. Subadditivity 
   \[
@@ -175,7 +176,7 @@ Lebesgue  Integral
 
 
   $(\Omega, \mathbb{F}, P)$ is a probability space where $\Omega$ is a set, and $\mathbb{F}$ is a sigma algebra, P is a probability measure. 
-  $\omgea \in \Omega$ is a sample point
+  $\omega \in \Omega$ is a sample point
 \begin{center}
 \begin{tikzpicture}
     % Sample space
@@ -304,8 +305,7 @@ Lebesgue  Integral
   \end{cases}
   \]
 
-  \[
-  \begin{center}
+    \begin{center}
   \begin{tikzpicture}
 
       % Time axis
@@ -331,8 +331,7 @@ Lebesgue  Integral
       \node[below] at (5,-0.9) {$n$ elementary steps};
 
   \end{tikzpicture}
-  \end{center}
-  \]
+    \end{center}
   \[
     W_0=0,\qquad W_t - W_s=\sum_{i=1}^{n}\Delta x Y_i,\qquad \Delta x = \sqrt{\frac{t-s}{n}}
   \]
@@ -381,6 +380,24 @@ Lebesgue  Integral
 \end{frame}
 
 \begin{frame}{Brownain Motion Illustration}
+  \begin{center}
+    \includegraphics[height=0.62\textheight]{figures/Bronwian_Motion.png}
+  \end{center}
+  \scriptsize Brownian Motion Python Script 
+\end{frame}
+
+\begin{frame}{Our Reading}
+  \begin{columns}[c]
+    \column{0.5\textwidth}
+    \centering
+    \includegraphics[height=0.62\textheight]{images.jpeg}\\[0.4em]
+    \scriptsize Lawrence C. Evans, \textit{An Introduction to Stochastic Differential Equations}
+
+    \column{0.5\textwidth}
+    \centering
+    \includegraphics[height=0.62\textheight]{9781118626399.jpg}\\[0.4em]
+    \scriptsize Gerald B. Folland, \textit{Real Analysis}
+  \end{columns}
 \end{frame}
 
 
